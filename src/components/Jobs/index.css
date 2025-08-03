@@ -1,0 +1,358 @@
+.jobs-route-container {
+  background-color: #000000;
+  min-height: 100vh;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+@media screen and (min-width: 768px) {
+  .jobs-route-container {
+    flex-direction: row;
+  }
+}
+
+.profile-checkbox-container {
+  min-width: 35%;
+  display: flex;
+  flex-direction: column;
+}
+
+@media screen and (max-width: 767px) {
+  .profile-checkbox-container {
+    align-self: center;
+    padding-left: 0px;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .profile-checkbox-container {
+    padding-left: 32px;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .profile-checkbox-container {
+    min-width: 30%;
+  }
+}
+
+.jobs-cards-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+@media screen and (min-width: 767px) {
+  .search-input-container-sm-view {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .search-input-container-lg-view {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .search-input-container-lg-view {
+    display: block;
+  }
+}
+
+.search-input-container {
+  background-color: transparent;
+  border: 1px solid #7e858e;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  width: 100%;
+  align-self: center;
+}
+
+@media screen and (min-width: 768px) {
+  .search-input-container {
+    margin-top: 22px;
+    margin-left: 32px;
+    width: 450px;
+    align-self: flex-start;
+  }
+}
+
+.search-input {
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 500;
+  background-color: transparent;
+  width: 100%;
+  border: none;
+  outline: none;
+  color: #cbd5e1;
+}
+
+.searchButton {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+.search-icon {
+  height: 20px;
+  width: 20px;
+  color: #cbd5e1;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+}
+
+.profile-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  background-size: cover;
+  width: 100%;
+  max-width: 350px;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  margin-top: 22px;
+  align-self: center;
+  border-radius: 20px;
+}
+
+.profile-image {
+  height: 70px;
+  width: 70px;
+}
+
+.profile-name {
+  font-size: 18px;
+  font-family: Roboto;
+  font-weight: 600;
+  color: #6366f1;
+}
+
+.profile-bio {
+  font-size: 15px;
+  font-family: Roboto;
+  font-weight: 600;
+  color: #2c364c;
+  margin-top: 0px;
+}
+
+.separator {
+  border: 1px solid #cbd5e1;
+  min-width: 100%;
+  max-width: 400px;
+  margin-top: 20px;
+}
+
+.employment-type-container {
+  display: flex;
+  flex-direction: column;
+  padding-left: 0px;
+  align-self: flex-start;
+}
+
+.employment-type-heading {
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 500;
+  color: #f8fafc;
+  line-height: 1.5;
+}
+
+@media screen and (min-width: 768px) {
+  .employment-type-heading {
+    font-size: 18px;
+  }
+}
+
+.employment-type-list-items {
+  padding-left: 0px;
+  margin-top: 0px;
+}
+
+.employment-type {
+  display: flex;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.checkbox-input {
+  margin-right: 10px;
+}
+
+.employment {
+  font-size: 13px;
+  font-family: Roboto;
+  font-weight: 500;
+  color: #f8fafc;
+  line-height: 1.5;
+}
+
+@media screen and (min-width: 768px) {
+  .employment {
+    font-size: 16px;
+  }
+}
+
+.salary-range-container {
+  display: flex;
+  flex-direction: column;
+  padding-left: 0px;
+  align-self: flex-start;
+}
+
+.salary-range-heading {
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 500;
+  color: #f8fafc;
+  line-height: 1.5;
+}
+
+@media screen and (min-width: 768px) {
+  .salary-range-heading {
+    font-size: 18px;
+  }
+}
+
+.salary-range-list-items {
+  padding-left: 0px;
+  margin-top: 0px;
+}
+
+.salary-range-item {
+  display: flex;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.radio-input {
+  margin-right: 10px;
+}
+
+.salary-range {
+  font-size: 13px;
+  font-family: Roboto;
+  font-weight: 500;
+  color: #f8fafc;
+  line-height: 1.5;
+}
+
+@media screen and (min-width: 768px) {
+  .salary-range {
+    font-size: 16px;
+  }
+}
+
+.retry-button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: Roboto;
+  color: #ffffff;
+  background-color: #4f46e5;
+  padding: 8px 16px 8px 16px;
+  align-self: center;
+}
+
+.jobs-failure-view-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 24px;
+}
+
+.jobs-failure-image {
+  height: 250px;
+  width: 250px;
+}
+
+@media screen and (min-width: 768px) {
+  .jobs-failure-image {
+    height: 400px;
+    width: 400px;
+  }
+}
+
+.jobs-failure-heading {
+  font-size: 20px;
+  font-family: Roboto;
+  font-weight: 500;
+  color: #f8fafc;
+  line-height: 1.5;
+}
+
+.jobs-failure-description {
+  font-size: 16px;
+  font-family: Roboto;
+  font-weight: 500;
+  color: #7e858e;
+  line-height: 1.5;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .jobs-failure-heading {
+    font-size: 25px;
+  }
+  .jobs-failure-description {
+    font-size: 18px;
+  }
+}
+
+.jobs-data-list-items {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-left: 0px;
+  align-self: center;
+}
+
+.no-jobs-view-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 24px;
+}
+
+.no-jobs-image {
+  height: 250px;
+  width: 250px;
+}
+
+@media screen and (min-width: 768px) {
+  .no-jobs-image {
+    height: 400px;
+    width: 400px;
+  }
+}
+
+.no-jobs-heading {
+  font-size: 20px;
+  font-family: Roboto;
+  font-weight: 500;
+  color: #f8fafc;
+  line-height: 1.5;
+}
+
+.no-jobs-description {
+  font-size: 16px;
+  font-family: Roboto;
+  font-weight: 500;
+  color: #7e858e;
+  line-height: 1.5;
+  text-align: center;
+}

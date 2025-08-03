@@ -1,0 +1,32 @@
+.skill-item {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  list-style-type: none;
+  height: 100px;
+  width: 100px;
+  margin-right: 20px;
+}
+
+.skill-image {
+  height: 50px;
+  width: 50px;
+  margin-right: 10px;
+}
+
+.skill-name {
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 500;
+  color: #f8fafc;
+}
+
+@media screen and (min-width: 768px) {
+  .skill-image {
+    height: 50px;
+    width: 50px;
+  }
+  .skill-name {
+    font-size: 18px;
+  }
+}

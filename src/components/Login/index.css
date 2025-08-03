@@ -1,0 +1,120 @@
+.login-page-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #000000;
+}
+
+.login-container {
+  background-color: #202020;
+  padding: 24px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 90%;
+  max-width: 600px;
+}
+
+.login-logo-image {
+  height: 30px;
+  width: 100px;
+}
+
+@media screen and (min-width: 768px) {
+  .login-logo-image {
+    height: 35px;
+    width: 120px;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .login-logo-image {
+    height: 40px;
+    width: 130px;
+  }
+}
+
+.user-details-container {
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+}
+
+.label {
+  font-size: 13px;
+  font-family: Roboto;
+  font-weight: 500;
+  color: #f1f5f9;
+  line-height: 1.5;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+@media screen and (min-width: 768px) {
+  .label {
+    font-size: 15px;
+  }
+}
+
+.input {
+  font-size: 13px;
+  line-height: 1.5;
+  font-family: Roboto;
+  color: #64748b;
+  background-color: transparent;
+  border: 1px solid #64748b;
+  padding: 8px;
+  border-radius: 4px;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .input {
+    font-size: 15px;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .input {
+    font-size: 17px;
+  }
+}
+
+.login-button {
+  background-color: #4f46e5;
+  color: #f8fafc;
+  font-size: 13px;
+  padding: 8px 16px 8px 16px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin-top: 20px;
+  border-radius: 4px;
+}
+
+@media screen and (min-width: 768px) {
+  .login-button {
+    font-size: 15px;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .login-button {
+    font-size: 17px;
+  }
+}
+
+.error-msg {
+  font-size: 13px;
+  font-family: Roboto;
+  color: #ff0b37;
+}
+
+@media screen and (min-width: 768px) {
+  .error-msg {
+    font-size: 15px;
+  }
+}
